@@ -589,7 +589,7 @@ const pmremGenerator = new THREE.PMREMGenerator(renderer);
 const exrLoader = new EXRLoader();
 
 exrLoader.load(
-  '/wasteland_clouds_puresky_4k.exr',
+  '/wasteland_clouds_puresky_1k.exr',
 
   (texture) => {
     // EXR 全景环境贴图
