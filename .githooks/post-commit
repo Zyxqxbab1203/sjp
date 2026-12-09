@@ -1,0 +1,12 @@
+#!/bin/sh
+
+echo "Commit completed. Pushing to GitHub..."
+
+git push
+
+if [ $? -ne 0 ]; then
+  echo "Auto push failed. Please check your Git connection."
+  exit 1
+fi
+
+echo "Successfully pushed to GitHub!"

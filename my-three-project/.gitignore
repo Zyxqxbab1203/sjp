@@ -4,4 +4,3 @@ dist-ssr/
 *.local
 .vscode/
 .DS_Store
-/public/wasteland_clouds_puresky_8k.exr

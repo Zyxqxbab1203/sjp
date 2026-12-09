@@ -326,7 +326,7 @@ let messageVisibilityTimer = null;
 // 四颗泡泡对应的音乐
 // =================================
 // 主线背景音乐
-const mainBackgroundAudio = new Audio('/main-background.mp3');
+const mainBackgroundAudio = new Audio('/audio/main-background.mp3.mp3');
 mainBackgroundAudio.preload = 'auto';
 
 mainBackgroundAudio.load();
@@ -367,10 +367,10 @@ window.addEventListener('pointerdown', function unlockAudio() {
   window.removeEventListener('pointerdown', unlockAudio);
 });
 const bubbleAudios = [
-  new Audio('/fresh-air.mp3.wav'),
-  new Audio('/take-a-break.mp3.mp3'),
-  new Audio('/little-time.mp3.mp3'),
-  new Audio('/something-sweet.mp3.mp3')
+  new Audio('/audio/fresh-air.mp3.wav'),
+  new Audio('/audio/take-a-break.mp3.mp3'),
+  new Audio('/audio/little-time.mp3.mp3'),
+  new Audio('/audio/something-sweet.mp3.mp3')
 ];
 
 bubbleAudios.forEach((audio) => {
@@ -589,7 +589,7 @@ const pmremGenerator = new THREE.PMREMGenerator(renderer);
 const exrLoader = new EXRLoader();
 
 exrLoader.load(
-  '/wasteland_clouds_puresky_1k.exr',
+  '/hdri/wasteland_clouds_puresky_1k.exr',
 
   (texture) => {
     // EXR 全景环境贴图
